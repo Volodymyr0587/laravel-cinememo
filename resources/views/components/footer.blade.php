@@ -1,6 +1,6 @@
 <footer {{ $attributes->merge([
-        'class' => "bg-black/90 border-t border-gray-800 text-gray-400",
-    ]) }}>
+    'class' => "bg-black/90 border-t border-gray-800 text-gray-400",
+]) }}>
     <div class="max-w-7xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
         <!-- Logo / App name -->
         <div class="flex items-center space-x-2">
@@ -29,18 +29,31 @@
                 @endauth
             @endif
         </nav>
+        <!-- Social links -->
+        <div class="flex items-center gap-4">
 
-        <!-- Social icons -->
-        <div class="flex space-x-4">
-            <a href="#" aria-label="X">
-                <x-svg.x />
+            <a href="#" aria-label="X" class="flex size-10 items-center justify-center rounded-full
+               text-white transition-colors hover:text-gray-400
+               focus-visible:outline-2 focus-visible:outline-offset-4
+               focus-visible:outline-white">
+                <x-svg.x class="size-8" />
             </a>
-            <a href="https://github.com/Volodymyr0587" target="_blank" aria-label="GitHub">
-                <x-svg.github class="" />
+
+            <a href="https://github.com/Volodymyr0587" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                class="flex size-10 items-center justify-center rounded-full
+               text-white transition-colors hover:text-gray-400
+               focus-visible:outline-2 focus-visible:outline-offset-4
+               focus-visible:outline-white">
+                <x-svg.github class="size-6" />
             </a>
-            <a href="#" aria-label="YouTube">
-                <x-svg.youtube />
+
+            <a href="#" aria-label="YouTube" class="flex size-10 items-center justify-center rounded-full
+               text-white transition-colors hover:text-red-500
+               focus-visible:outline-2 focus-visible:outline-offset-4
+               focus-visible:outline-white">
+                <x-svg.youtube class="size-6" />
             </a>
+
         </div>
     </div>
     <div class="border-t border-gray-800 mt-4">
